@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Casper is an independent Discord bot for virtual airline flight reporting, pilot management and staff review.">
+<meta name="theme-color" content="#101923">
+<title>Casper — Virtual airline management</title>
+<link rel="icon" href="casper-logo.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <nav class="shell nav" aria-label="Main navigation">
+    <a class="brand" href="./"><img src="casper-logo.png" alt="" width="44" height="44"><span>Casper</span></a>
+    <div class="navlinks"><a href="#features">Features</a><a href="#integration">Integration</a><a href="privacy.html">Privacy</a></div>
+    <a class="navcta" href="#commands">Commands</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="shell hero">
+    <div class="hero-copy">
+      <p class="eyebrow"><span></span> BUILT FOR DISCORD</p>
+      <h1>Virtual airline<br>management.<br><em>Simplified.</em></h1>
+      <p class="lede">Manage pilot registrations, submit flight reports and review flights — all inside your virtual airline's Discord server.</p>
+      <div class="actions"><a class="button primary" href="#features">Explore Casper</a><a class="button secondary" href="#commands">View commands</a></div>
+      <p class="small">Independent project for the flight simulation community.</p>
+    </div>
+    <div class="hero-visual">
+      <div class="visual-top"><span>FLIGHT OPERATIONS</span><span>DISCORD BOT</span></div>
+      <div class="logo-panel"><img src="casper-logo.png" alt="Casper's black-and-white smiling ghost logo and wordmark"></div>
+      <div class="visual-bottom"><span><i></i> Manual reporting available</span><span>CASPER</span></div>
+    </div>
+  </section>
+  <section class="band" id="features">
+    <div class="shell">
+      <div class="section-heading"><div><p class="eyebrow">THE TOOLKIT</p><h2>Keep your airline moving.</h2></div><p>Simple tools for pilots and staff, with a consistent workflow from registration to approval.</p></div>
+      <div class="features">
+        <article><h3>Pilot registration</h3><p>Register Discord members with their airline callsigns and maintain pilot records.</p></article>
+        <article><h3>PIREP submissions</h3><p>File flight numbers, routes, aircraft, duration and landing rates using a slash command.</p></article>
+        <article><h3>Staff review</h3><p>Approve or reject reports with role-restricted buttons and visible review status.</p></article>
+        <article><h3>Flight statistics</h3><p>View approved manually reported flight hours, pilot ranks and leaderboards.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="shell workflow" id="commands">
+    <div class="workflow-copy"><p class="eyebrow">IN DISCORD</p><h2>From flight to flight report.</h2><p>Casper uses Discord commands and interactive embeds. Pilots submit their reports and authorized staff make the final decision.</p>
+      <dl class="command-list"><div><dt>/register</dt><dd>Register a pilot callsign</dd></div><div><dt>/pirep</dt><dd>File a manual flight report</dd></div><div><dt>/stats</dt><dd>View approved flight totals</dd></div><div><dt>/leaderboard</dt><dd>Compare approved manual flight hours</dd></div></dl>
+    </div>
+    <div class="mock" aria-label="Sample Casper flight report, for illustration only">
+      <div class="mock-top"><img src="casper-logo.png" alt=""><strong>Casper</strong><span class="app">APP</span><span class="muted">Example report</span></div>
+      <div class="mock-embed">
+        <div class="mock-heading"><div><span>CASPER | FLIGHT OPERATIONS</span><h3>Flight Report — VAX401</h3></div><img src="casper-logo.png" alt=""></div>
+        <div class="route">KSFO <span>✈</span> KSEA</div>
+        <div class="report-fields"><div><small>Pilot</small><b>VAX001</b></div><div><small>Aircraft</small><b>A320</b></div><div><small>Flight time</small><b>2h 05m</b></div><div><small>Landing rate</small><b>−150 fpm</b></div><div><small>Status</small><b class="pending">Pending review</b></div><div><small>Report ID</small><b>7b2c4a11</b></div></div>
+        <p class="mock-footer">Casper Flight Operations</p>
+      </div>
+      <div class="mock-actions" aria-hidden="true"><span>Approve</span><span>Reject</span></div>
+      <p class="mock-caption">Illustrative preview using fictional flight data.</p>
+    </div>
+  </section>
+  <section class="band integration" id="integration">
+    <div class="shell integration-grid">
+      <div><p class="eyebrow">INFINITE FLIGHT</p><h2>Flight data, when you need it.</h2><p class="lede">Casper is being developed to retrieve authorized public flight and logbook information through Infinite Flight's Live API v3.</p><p class="status"><span></span> API integration planned — access not yet approved</p></div>
+      <div class="integration-card"><h3>Designed with data boundaries</h3><ul><li>On-demand flight and logbook retrieval, subject to approval.</li><li>Permitted identifiers and independent staff decisions retained.</li><li>API-derived history and totals not permanently archived.</li><li>Rate limits and caching restrictions respected.</li></ul><a href="privacy.html">Read the privacy information</a></div>
+    </div>
+  </section>
+  <section class="shell about"><h2>Built for the virtual airline community.</h2><p>Casper is currently operating in a single Discord server. Making it configurable for additional virtual airlines is a future development goal; public installation is not currently offered.</p><a class="button secondary" href="https://github.com/JordanFour/casper/issues">Project feedback on GitHub</a></section>
+</main>
+<footer class="footer"><div class="shell footer-inner"><div class="brand"><img src="casper-logo.png" alt="" width="40" height="40"><span>Casper</span></div><p>Independent simulation project. Not affiliated with Infinite Flight or Discord.</p><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div></footer>
+</body>
+</html>
